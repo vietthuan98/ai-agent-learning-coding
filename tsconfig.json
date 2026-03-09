@@ -1,0 +1,3 @@
+{
+  "extends": "@ai-agent-learning-coding/config/tsconfig.base.json"
+}

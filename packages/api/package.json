@@ -1,0 +1,29 @@
+{
+  "name": "@ai-agent-learning-coding/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@ai-agent-learning-coding/auth": "*",
+    "@ai-agent-learning-coding/db": "*",
+    "@ai-agent-learning-coding/env": "*",
+    "@orpc/client": "^1.12.2",
+    "@orpc/openapi": "^1.12.2",
+    "@orpc/server": "^1.12.2",
+    "@orpc/zod": "^1.12.2",
+    "dotenv": "^17.2.2",
+    "next": "^16.1.1",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@ai-agent-learning-coding/config": "*",
+    "typescript": "^5"
+  }
+}
